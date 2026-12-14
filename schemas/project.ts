@@ -20,6 +20,8 @@ export default defineType({
         list: [
           { title: 'Nonprofit', value: 'NONPROFIT' },
           { title: 'Church', value: 'CHURCH' },
+          { title: 'Ministry', value: 'MINISTRY' },
+          { title: 'Advocacy Services', value: 'ADVOCACY SERVICES' },
           { title: 'HOA', value: 'HOA' },
           { title: 'Local Business', value: 'LOCAL BUSINESS' },
           { title: 'Local Insurance', value: 'LOCAL INSURANCE' },
